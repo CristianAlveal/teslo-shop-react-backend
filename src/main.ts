@@ -12,7 +12,7 @@ async function bootstrap() {
 
  app.enableCors({
     origin: [
-      'https://teslo-shop-react-frontend-ptk8.netlify.app',
+      'https://https://teslo-shop-x59p.netlify.app.netlify.app',
     ],
     methods: 'GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS',
     credentials: true,
