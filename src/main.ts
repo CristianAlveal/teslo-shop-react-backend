@@ -10,9 +10,9 @@ async function bootstrap() {
 
   app.setGlobalPrefix('api');
 
- app.enableCors({
+  app.enableCors({
     origin: [
-      'https://https://teslo-shop-x59p.netlify.app.netlify.app',
+      'http://localhost:5173',
     ],
     methods: 'GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS',
     credentials: true,
